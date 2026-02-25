@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "JobPlatform.Application/1.0.0": {
+        "dependencies": {
+          "JobPlatform.Domain": "1.0.0"
+        },
+        "runtime": {
+          "JobPlatform.Application.dll": {}
+        }
+      },
+      "JobPlatform.Domain/1.0.0": {
+        "runtime": {
+          "JobPlatform.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "JobPlatform.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "JobPlatform.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

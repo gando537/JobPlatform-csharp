@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "zB8FF6tGbW6zsBl+vL7A2jtGpphrRyrHQxYFtM8AA24=",
+  "Source": "JobPlatform.Api",
+  "BasePath": "_content/JobPlatform.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

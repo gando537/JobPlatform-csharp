@@ -1,0 +1,15 @@
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/bin/Debug/net8.0/JobPlatform.Application.deps.json
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/bin/Debug/net8.0/JobPlatform.Application.dll
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/bin/Debug/net8.0/JobPlatform.Application.pdb
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/JobPlatform.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/JobPlatform.Application.AssemblyInfoInputs.cache
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/JobPlatform.Application.AssemblyInfo.cs
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/JobPlatform.Application.csproj.CoreCompileInputs.cache
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/JobPlatform.Application.dll
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/refint/JobPlatform.Application.dll
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/JobPlatform.Application.pdb
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/ref/JobPlatform.Application.dll
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/bin/Debug/net8.0/JobPlatform.Domain.dll
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/bin/Debug/net8.0/JobPlatform.Domain.pdb
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/JobPlatform.Application.csproj.AssemblyReference.cache
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/Debug/net8.0/JobPlatform.Application.csproj.CopyComplete

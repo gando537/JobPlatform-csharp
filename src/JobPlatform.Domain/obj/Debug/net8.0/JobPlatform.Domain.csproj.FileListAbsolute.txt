@@ -1,0 +1,11 @@
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/bin/Debug/net8.0/JobPlatform.Domain.deps.json
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/bin/Debug/net8.0/JobPlatform.Domain.dll
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/bin/Debug/net8.0/JobPlatform.Domain.pdb
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/Debug/net8.0/JobPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/Debug/net8.0/JobPlatform.Domain.AssemblyInfoInputs.cache
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/Debug/net8.0/JobPlatform.Domain.AssemblyInfo.cs
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/Debug/net8.0/JobPlatform.Domain.csproj.CoreCompileInputs.cache
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/Debug/net8.0/JobPlatform.Domain.dll
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/Debug/net8.0/refint/JobPlatform.Domain.dll
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/Debug/net8.0/JobPlatform.Domain.pdb
+/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/Debug/net8.0/ref/JobPlatform.Domain.dll

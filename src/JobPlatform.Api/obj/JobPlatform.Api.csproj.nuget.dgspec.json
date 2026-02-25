@@ -1,0 +1,270 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Api/JobPlatform.Api.csproj": {}
+  },
+  "projects": {
+    "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Api/JobPlatform.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Api/JobPlatform.Api.csproj",
+        "projectName": "JobPlatform.Api",
+        "projectPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Api/JobPlatform.Api.csproj",
+        "packagesPath": "/Users/mdiallo/.nuget/packages/",
+        "outputPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/mdiallo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Infrastructure/JobPlatform.Infrastructure.csproj": {
+                "projectPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Infrastructure/JobPlatform.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/JobPlatform.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/JobPlatform.Application.csproj",
+        "projectName": "JobPlatform.Application",
+        "projectPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/JobPlatform.Application.csproj",
+        "packagesPath": "/Users/mdiallo/.nuget/packages/",
+        "outputPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/mdiallo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/JobPlatform.Domain.csproj": {
+                "projectPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/JobPlatform.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/JobPlatform.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/JobPlatform.Domain.csproj",
+        "projectName": "JobPlatform.Domain",
+        "projectPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/JobPlatform.Domain.csproj",
+        "packagesPath": "/Users/mdiallo/.nuget/packages/",
+        "outputPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/mdiallo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Infrastructure/JobPlatform.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Infrastructure/JobPlatform.Infrastructure.csproj",
+        "projectName": "JobPlatform.Infrastructure",
+        "projectPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Infrastructure/JobPlatform.Infrastructure.csproj",
+        "packagesPath": "/Users/mdiallo/.nuget/packages/",
+        "outputPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/mdiallo/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/JobPlatform.Application.csproj": {
+                "projectPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Application/JobPlatform.Application.csproj"
+              },
+              "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/JobPlatform.Domain.csproj": {
+                "projectPath": "/Users/mdiallo/Desktop/CSharp/MonProjetCSharp/JobPlatform/src/JobPlatform.Domain/JobPlatform.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
